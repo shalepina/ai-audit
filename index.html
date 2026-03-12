@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Visibility Audit</title>
+
+<style>
+
+body{
+font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+background:#0f172a;
+color:white;
+margin:0;
+display:flex;
+align-items:center;
+justify-content:center;
+height:100vh;
+}
+
+.container{
+text-align:center;
+max-width:800px;
+padding:40px;
+}
+
+h1{
+font-size:42px;
+margin-bottom:10px;
+}
+
+p{
+color:#94a3b8;
+margin-bottom:40px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.card{
+background:#1e293b;
+padding:25px;
+border-radius:12px;
+text-decoration:none;
+color:white;
+transition:0.25s;
+border:1px solid #334155;
+}
+
+.card:hover{
+transform:translateY(-5px);
+background:#334155;
+}
+
+.title{
+font-size:20px;
+margin-bottom:8px;
+}
+
+.desc{
+font-size:14px;
+color:#94a3b8;
+}
+
+.footer{
+margin-top:50px;
+font-size:13px;
+color:#64748b;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>AI Visibility Audit</h1>
+<p>Snapshots showing how AI models see the Yarvet brand.</p>
+
+<div class="cards">
+
+<a class="card" href="chatgpt-yarvet-snapshot (1).html">
+<div class="title">ChatGPT</div>
+<div class="desc">Brand snapshot from ChatGPT</div>
+</a>
+
+<a class="card" href="yarvet-ai-snapshot-claude.html">
+<div class="title">Claude</div>
+<div class="desc">Brand visibility inside Claude AI</div>
+</a>
+
+<a class="card" href="yarvet-ai-snapshot-deepseek.html">
+<div class="title">DeepSeek</div>
+<div class="desc">DeepSeek AI brand representation</div>
+</a>
+
+</div>
+
+<div class="footer">
+AI Visibility Audit • GitHub Pages
+</div>
+
+</div>
+
+</body>
+</html>
